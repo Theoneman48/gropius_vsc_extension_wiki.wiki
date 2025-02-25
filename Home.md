@@ -1,7 +1,7 @@
 # Workspaces in Visual Studio Code
 * Sammlung von Projekten und Einstellungen
-* Bestehen aus
- * Entweder einzelner Ordner
+    * Bestehen aus
+* Entweder einzelner Ordner
 ** Oder mehreren Ordnern
 * Organisation von mehreren unabhängigen Projekten in VS-Code durch multi-root Workspaces
 * Nutzung und Zugriff
