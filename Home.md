@@ -1,1 +1,36 @@
-Welcome to the gropius_vsc_extension_wiki wiki!
+# Workspaces in Visual Studio Code
+* Sammlung von Projekten und Einstellungen
+* Bestehen aus
+** Entweder einzelner Ordner
+** Oder mehreren Ordnern
+* Organisation von mehreren unabhängigen Projekten in VS-Code durch multi-root Workspaces
+* Nutzung und Zugriff
+** API: vscode.workspace
+o	 
+-	Webview UI Toolkit
+o	Verwendung von Workspaces geht nicht direkt
+o	Einen direkten Zugriff auf die VS Code API
+o	Abruf von vscode.worksspace.workspaceFolder
+o	Mittels postMessage
+Konfigurationsdatei für Workspaces:
+-	.code-workspace
+-	Json
+-	Beispiel:
+ 
+-	folders: Ordner für Workspace
+-	settings: Einstellungen für Workspace -> überschreibt settings.json
+-	Mehrere Ordner auf einmal öffnen: Datei -> Ordner öffnen oder Drag & Drop
+o	Dann Arbeitsbereich/Workspace speichern unter
+o	Speichern der Datei -> .code-workspace ist erstellt
+Erstellen von .code-workspace in Extension
+ 
+	Holt den aktuellen Workspace-Ordner
+	Erstellt die Datei
+	Speichert aktuelle Ordner und die Einstellungen
+Wichtige Links:
+https://code.visualstudio.com/docs/editor/workspaces/workspaces
+https://code.visualstudio.com/docs/editor/workspaces/multi-root-workspaces
+Beschreibung aus Proposal:
+Bei der Verwaltung komponentenübergreifender Probleme ist die Verwendung von (Multi-Root-)Workspaces in VS-Code unerlässlich. Innerhalb eines Workspace können mehrere Repositories hinzugefügt werden, was ein umfassendes komponentenübergreifendes Issue Management ermöglicht. Da die Erweiterung Komponenten (oder Komponentenversionen) nicht automatisch bestimmten Repositories zuordnen kann, wird dieses Mapping manuell über eine Workspace-Konfigurationsdatei konfiguriert.
+In Szenarien, in denen eine Komponente und ein sie betreffender Issue ausgewählt werden, können die zugehörigen Artefakte auch für andere verwandte Komponenten relevant sein. Um die Navigation und Orientierung zu verbessern, wird die Erweiterung die Möglichkeit bieten, auf verschiedene Abschnitte eines Artefakts zu klicken. Auf diese Weise können die Benutzer direkt zu der entsprechenden Codestelle innerhalb der entsprechenden Komponente springen. Darüber hinaus wird der betroffene Bereich hervorgehoben, wobei Start- und Endmarkierungen in der Haltepunktleiste angezeigt werden, was für Klarheit und verbessert die Effizienz des Arbeitsablaufs.
+
