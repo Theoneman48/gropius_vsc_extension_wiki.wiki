@@ -5,7 +5,19 @@
     * Oder mehreren Ordnern
 * Organisation von mehreren unabhängigen Projekten in VS-Code durch multi-root Workspaces
 * Nutzung und Zugriff
-    * API: vscode.workspace	 
+    * API: vscode.workspace
+`
+import * as vscode from 'vscode';
+
+export function activate(context: vscode.ExtensionContext) {
+    const workspaceFolders = vscode.workspace.workspaceFolders;
+
+    if(workspaceFolders) {
+        console.log(workspaceFolders.map(f => f.uri.fsPath));
+    } else {
+        ...
+    }
+` 
 *	Webview UI Toolkit
     * Verwendung von Workspaces geht nicht direkt
     * Einen direkten Zugriff auf die VS Code API
