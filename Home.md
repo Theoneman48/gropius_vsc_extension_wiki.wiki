@@ -48,7 +48,7 @@ export function activate(context: vscode.ExtensionContext) {
     * Dann Arbeitsbereich/Workspace speichern unter
     * Speichern der Datei -> .code-workspace ist erstellt
 ## Erstellen von .code-workspace in Extension
- 
+![image](https://github.com/user-attachments/assets/04a69728-e572-4647-a8bd-a04d34ceb724)
 * Holt den aktuellen Workspace-Ordner
 * Erstellt die Datei
 * Speichert aktuelle Ordner und die Einstellungen
