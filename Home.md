@@ -5,32 +5,45 @@
     * Oder mehreren Ordnern
 * Organisation von mehreren unabhängigen Projekten in VS-Code durch multi-root Workspaces
 * Nutzung und Zugriff
-    * API: vscode.workspace
-o	 
--	Webview UI Toolkit
-o	Verwendung von Workspaces geht nicht direkt
-o	Einen direkten Zugriff auf die VS Code API
-o	Abruf von vscode.worksspace.workspaceFolder
-o	Mittels postMessage
-Konfigurationsdatei für Workspaces:
--	.code-workspace
--	Json
--	Beispiel:
+    * API: vscode.workspace	 
+*	Webview UI Toolkit
+    * Verwendung von Workspaces geht nicht direkt
+    * Einen direkten Zugriff auf die VS Code API
+    * Abruf von vscode.worksspace.workspaceFolder
+    * Mittels postMessage
+## Konfigurationsdatei für Workspaces:
+*.code-workspace
+* Json
+* Beispiel:
+ `
+{
+    "folders": [
+        { "path": "project1" },
+        { "path": "project2" }
+    ],
+    "settings": {
+        "editor.tabSize": ",
+        "files.exclude": {
+            "**/.git": true,
+            "**/node_modules": true
+        }
+    }
+}
+`
+* folders: Ordner für Workspace
+* settings: Einstellungen für Workspace -> überschreibt settings.json
+* Mehrere Ordner auf einmal öffnen: Datei -> Ordner öffnen oder Drag & Drop
+    * Dann Arbeitsbereich/Workspace speichern unter
+    * Speichern der Datei -> .code-workspace ist erstellt
+## Erstellen von .code-workspace in Extension
  
--	folders: Ordner für Workspace
--	settings: Einstellungen für Workspace -> überschreibt settings.json
--	Mehrere Ordner auf einmal öffnen: Datei -> Ordner öffnen oder Drag & Drop
-o	Dann Arbeitsbereich/Workspace speichern unter
-o	Speichern der Datei -> .code-workspace ist erstellt
-Erstellen von .code-workspace in Extension
- 
-	Holt den aktuellen Workspace-Ordner
-	Erstellt die Datei
-	Speichert aktuelle Ordner und die Einstellungen
-Wichtige Links:
+* Holt den aktuellen Workspace-Ordner
+* Erstellt die Datei
+* Speichert aktuelle Ordner und die Einstellungen
+### Wichtige Links:
 https://code.visualstudio.com/docs/editor/workspaces/workspaces
 https://code.visualstudio.com/docs/editor/workspaces/multi-root-workspaces
-Beschreibung aus Proposal:
-Bei der Verwaltung komponentenübergreifender Probleme ist die Verwendung von (Multi-Root-)Workspaces in VS-Code unerlässlich. Innerhalb eines Workspace können mehrere Repositories hinzugefügt werden, was ein umfassendes komponentenübergreifendes Issue Management ermöglicht. Da die Erweiterung Komponenten (oder Komponentenversionen) nicht automatisch bestimmten Repositories zuordnen kann, wird dieses Mapping manuell über eine Workspace-Konfigurationsdatei konfiguriert.
-In Szenarien, in denen eine Komponente und ein sie betreffender Issue ausgewählt werden, können die zugehörigen Artefakte auch für andere verwandte Komponenten relevant sein. Um die Navigation und Orientierung zu verbessern, wird die Erweiterung die Möglichkeit bieten, auf verschiedene Abschnitte eines Artefakts zu klicken. Auf diese Weise können die Benutzer direkt zu der entsprechenden Codestelle innerhalb der entsprechenden Komponente springen. Darüber hinaus wird der betroffene Bereich hervorgehoben, wobei Start- und Endmarkierungen in der Haltepunktleiste angezeigt werden, was für Klarheit und verbessert die Effizienz des Arbeitsablaufs.
+### Beschreibung aus Proposal:
+_Bei der Verwaltung komponentenübergreifender Probleme ist die Verwendung von (Multi-Root-)Workspaces in VS-Code unerlässlich. Innerhalb eines Workspace können mehrere Repositories hinzugefügt werden, was ein umfassendes komponentenübergreifendes Issue Management ermöglicht. Da die Erweiterung Komponenten (oder Komponentenversionen) nicht automatisch bestimmten Repositories zuordnen kann, wird dieses Mapping manuell über eine Workspace-Konfigurationsdatei konfiguriert._
+_In Szenarien, in denen eine Komponente und ein sie betreffender Issue ausgewählt werden, können die zugehörigen Artefakte auch für andere verwandte Komponenten relevant sein. Um die Navigation und Orientierung zu verbessern, wird die Erweiterung die Möglichkeit bieten, auf verschiedene Abschnitte eines Artefakts zu klicken. Auf diese Weise können die Benutzer direkt zu der entsprechenden Codestelle innerhalb der entsprechenden Komponente springen. Darüber hinaus wird der betroffene Bereich hervorgehoben, wobei Start- und Endmarkierungen in der Haltepunktleiste angezeigt werden, was für Klarheit und verbessert die Effizienz des Arbeitsablaufs._
 
