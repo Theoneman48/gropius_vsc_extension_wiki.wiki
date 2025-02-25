@@ -1,11 +1,11 @@
 # Workspaces in Visual Studio Code
 * Sammlung von Projekten und Einstellungen
     * Bestehen aus
-* Entweder einzelner Ordner
-** Oder mehreren Ordnern
+    * Entweder einzelner Ordner
+    * Oder mehreren Ordnern
 * Organisation von mehreren unabhängigen Projekten in VS-Code durch multi-root Workspaces
 * Nutzung und Zugriff
-** API: vscode.workspace
+    * API: vscode.workspace
 o	 
 -	Webview UI Toolkit
 o	Verwendung von Workspaces geht nicht direkt
