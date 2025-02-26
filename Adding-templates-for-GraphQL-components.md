@@ -1,4 +1,4 @@
-* Clone template importer
+* Clone template importer: https://github.com/ccims/template-importer
 * Open repository in vs-code or in a terminal
 * Run:
    * npm i
