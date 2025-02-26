@@ -42,6 +42,8 @@ export function activate(context: vscode.ExtensionContext) {
     }
 }
 `
+![image](https://github.com/user-attachments/assets/1e318e12-5b62-4704-950a-d4cd8e21190d)
+
 * folders: Ordner für Workspace
 * settings: Einstellungen für Workspace -> überschreibt settings.json
 * Mehrere Ordner auf einmal öffnen: Datei -> Ordner öffnen oder Drag & Drop
