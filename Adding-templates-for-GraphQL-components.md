@@ -4,6 +4,7 @@
    * npm i
    * npm run build
 * Copy template.json to directory
+[templates 1.json](https://github.com/user-attachments/files/18978690/templates.1.json)
 * Open Gropius
    * Homepage -> Admin -> OAuth2 -> +
       * Local
