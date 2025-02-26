@@ -60,6 +60,7 @@ export function activate(context: vscode.ExtensionContext) {
 ### Wichtige Links:
 https://code.visualstudio.com/docs/editor/workspaces/workspaces
 https://code.visualstudio.com/docs/editor/workspaces/multi-root-workspaces
+
 Example-Extension which uses workspaces: https://marketplace.visualstudio.com/items?itemName=go2sh.cmake-integration-vscode
 ### Beschreibung aus Proposal:
 _Bei der Verwaltung komponentenübergreifender Probleme ist die Verwendung von (Multi-Root-)Workspaces in VS-Code unerlässlich. Innerhalb eines Workspace können mehrere Repositories hinzugefügt werden, was ein umfassendes komponentenübergreifendes Issue Management ermöglicht. Da die Erweiterung Komponenten (oder Komponentenversionen) nicht automatisch bestimmten Repositories zuordnen kann, wird dieses Mapping manuell über eine Workspace-Konfigurationsdatei konfiguriert._
