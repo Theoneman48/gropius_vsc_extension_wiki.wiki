@@ -18,5 +18,5 @@
       * Secret-Key -> Key-Symbol
 
 `
-npm start ./template.json _id-of-client secret-key_
+npm start ./template.json <id-of-client> <secret-key>
 `
