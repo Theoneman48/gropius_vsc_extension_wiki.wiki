@@ -61,7 +61,8 @@ export function activate(context: vscode.ExtensionContext) {
 https://code.visualstudio.com/docs/editor/workspaces/workspaces
 https://code.visualstudio.com/docs/editor/workspaces/multi-root-workspaces
 
-Example-Extension which uses workspaces: https://marketplace.visualstudio.com/items?itemName=go2sh.cmake-integration-vscode
+Example-Extension which uses workspaces: 
+https://marketplace.visualstudio.com/items?itemName=go2sh.cmake-integration-vscode
 ### Beschreibung aus Proposal:
 _Bei der Verwaltung komponentenübergreifender Probleme ist die Verwendung von (Multi-Root-)Workspaces in VS-Code unerlässlich. Innerhalb eines Workspace können mehrere Repositories hinzugefügt werden, was ein umfassendes komponentenübergreifendes Issue Management ermöglicht. Da die Erweiterung Komponenten (oder Komponentenversionen) nicht automatisch bestimmten Repositories zuordnen kann, wird dieses Mapping manuell über eine Workspace-Konfigurationsdatei konfiguriert._
 _In Szenarien, in denen eine Komponente und ein sie betreffender Issue ausgewählt werden, können die zugehörigen Artefakte auch für andere verwandte Komponenten relevant sein. Um die Navigation und Orientierung zu verbessern, wird die Erweiterung die Möglichkeit bieten, auf verschiedene Abschnitte eines Artefakts zu klicken. Auf diese Weise können die Benutzer direkt zu der entsprechenden Codestelle innerhalb der entsprechenden Komponente springen. Darüber hinaus wird der betroffene Bereich hervorgehoben, wobei Start- und Endmarkierungen in der Haltepunktleiste angezeigt werden, was für Klarheit und verbessert die Effizienz des Arbeitsablaufs._
