@@ -7,7 +7,7 @@
 * Nutzung und Zugriff
     * API: vscode.workspace
 
-![image](https://github.com/user-attachments/assets/9cac7449-a74c-497e-95cb-7b64f0c32fdd)
+![image](https://github.com/user-attachments/assets/9cac7449-a74c-497e-95cb-7b64f0c32fdd)  
 
 `
 import * as vscode from 'vscode';
