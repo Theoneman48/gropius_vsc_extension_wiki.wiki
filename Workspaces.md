@@ -29,7 +29,7 @@ export function activate(context: vscode.ExtensionContext) {
 ## Konfigurationsdatei für Workspaces:
 *.code-workspace
 * Json
-* Beispiel:
+* Beispiel:  
  `
 {
     "folders": [
