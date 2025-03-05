@@ -19,7 +19,7 @@ This documentation provides resources and guides to help you get started and mak
 ### 🔹 [Adding Templates for GraphQL Components](https://github.com/Theoneman48/gropius_vsc_extension_wiki/wiki/Adding-templates-for-GraphQL-components)
 Learn how to add templates for GraphQL components to streamline your development process.
 
-### 🔹 [Biweekly Meetings](https://github.com/Theoneman48/gropius_vsc_extension_wiki/wiki/Biweekly-mit-Sandro-am-05.03.2025)
+### 🔹 [Biweekly Meetings](https://github.com/Theoneman48/gropius_vsc_extension_wiki/wiki/Biweekly-05.03.2025)
 Stay updated with our **biweekly meetings** and discussions. The next meeting: **05.03.2025**.
 
 ### 🔹 [General Information About Gropius](https://github.com/Theoneman48/gropius_vsc_extension_wiki/wiki/General-information-about-gropius)
